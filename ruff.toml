@@ -1,0 +1,4 @@
+[lint]
+select = ["ALL"]
+#select = ["E4", "E7", "E9", "A", "B", "F", "S", "I", "W"]
+ignore = ["S101", "D", "ANN204", "EM101", "PTH123", "PLR2004", "TRY003", "FBT", "CPY", "T201", "S311", "TRY301"]
